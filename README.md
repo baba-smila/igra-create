@@ -20,17 +20,17 @@ interactive terminal. In non-interactive runs without a detectable IDE, it
 adds no editor-specific files. The VS Code, Cursor, and Windsurf options share
 VS Code-style launch configurations; JetBrains uses npm run configurations.
 
-The initializer reuses `@igrajs/core`'s project generator, including empty
+The initializer reuses `@igrajs/cli`'s project generator, including empty
 destination directories, language selection, and the `default`, `audio`,
 `body`, and `audio-body` sketch templates. Templates are fetched from GitHub.
-For adding sketches to an existing project, run `npx igra create sketch my-sketch`.
+For adding sketches to an existing project, run `igra create sketch my-sketch`
+with the global CLI installed.
 
 ## Publishing
 
-Publish a matching version of `@igrajs/core` with the `./create` export first,
-then publish this package with `npm publish` from this directory. Keep the
-dependency version aligned with that core release. This package is only an
-npm initializer adapter, not another framework runtime package.
+Publish `@igrajs/cli` before this package, and publish `@igrajs/core` before
+creating projects. This package is only an npm initializer adapter, not another
+framework runtime package.
 
 The project scaffold and IDE templates must also be published to the configured
 GitHub template source before the released initializer can retrieve them.

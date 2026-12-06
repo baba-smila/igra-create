@@ -3,14 +3,14 @@
 Create an IGRAjs project without globally installing the CLI:
 
 ```bash
-npm create igra@latest
-npm create igra@latest my-art -- --language ts --template audio --install
-npm create igra@latest my-art -- --language js --template default --no-install
-npm create igra@latest my-art -- --ide vscode
+npm create igra@next
+npm create igra@next my-art -- --language ts --template audio --install
+npm create igra@next my-art -- --language js --template default --no-install
+npm create igra@next my-art -- --ide vscode
 ```
 
-`npm create igra` is also supported; `@latest` explicitly selects the latest
-initializer. Flags after `--` are forwarded to IGRA. Without a project name,
+Until a stable release is published, select the prerelease explicitly with
+`npm create igra@next`. Flags after `--` are forwarded to IGRA. Without a project name,
 the initializer prompts in an interactive terminal.
 
 Project creation adds `AGENTS.md` with IGRA-specific guidance. `--ide` accepts

@@ -6,8 +6,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/baba-smila/igrajs.git",
-    "directory": "create-igra"
+    "url": "https://github.com/baba-smila/igra-create.git"
   },
   "bin": {
     "create-igra": "./bin/create-igra.js"
